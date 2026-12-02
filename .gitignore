@@ -1,4 +1,8 @@
+# Zig
 .zig-cache/
 zig-out/
 zig-pkg/
 *.o
+
+# Puzzle inputs are personal and shouldn't be redistributed
+input*.txt
