@@ -1,5 +1,5 @@
 [tasks.run]
-run = "zig run -O ReleaseFast main.zig -- input.txt"
+run = "zig run main.zig -- input.txt"
 
 [tasks.test]
 run = "zig test main.zig"
