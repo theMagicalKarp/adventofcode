@@ -1,0 +1,5 @@
+[tasks.run]
+run = "zig run main.zig -- input.txt"
+
+[tasks.test]
+run = "zig test main.zig"
